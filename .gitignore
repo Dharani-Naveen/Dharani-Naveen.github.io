@@ -1,0 +1,16 @@
+# Interview prep is personal — keep it local, don't publish
+interview-prep.md
+interview-prep.html
+Dharani_VP_Interview_Prep.pdf
+
+# Markdown source for resume (HTML is authoritative)
+resume.md
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp

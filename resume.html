@@ -1,0 +1,430 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Dharani V P — Résumé</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;1,400;1,500&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      /* ATS-friendly: single column, real text, no tables, no images.
+         Fraunces is used only for italic accents — Arial does all the
+         heavy lifting so ATS parsers see plain text. */
+      @page {
+        size: Letter;
+        margin: 0.5in 0.55in;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 10pt;
+        line-height: 1.5;
+        color: #1a1611;
+        background: #ffffff;
+      }
+      .serif {
+        font-family: "Fraunces", Georgia, serif;
+        font-style: italic;
+        font-weight: 500;
+      }
+
+      /* ───── header ───── */
+      .header {
+        padding-bottom: 10px;
+        border-bottom: 2px solid #d6724a;
+        margin-bottom: 14px;
+      }
+      .name {
+        font-size: 26pt;
+        font-weight: 700;
+        letter-spacing: 0.05em;
+        margin: 0 0 4px;
+        line-height: 1;
+      }
+      .role {
+        font-size: 9.5pt;
+        color: #d6724a;
+        font-weight: 700;
+        margin: 0 0 10px;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+      }
+      .contact-bar {
+        font-size: 9.5pt;
+        color: #1a1611;
+        line-height: 1.6;
+        margin: 0;
+      }
+      .contact-bar a {
+        color: #1a1611;
+        text-decoration: none;
+      }
+      .contact-bar .sep {
+        color: #b8af95;
+        margin: 0 7px;
+      }
+      .contact-bar .label {
+        color: #d6724a;
+        font-weight: 700;
+        font-size: 8pt;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        margin-right: 5px;
+      }
+      .contact-bar .url {
+        color: #d6724a;
+        font-weight: 600;
+      }
+
+      /* ───── section ───── */
+      .section {
+        margin-bottom: 14px;
+        page-break-inside: avoid;
+      }
+      h2 {
+        font-size: 9.5pt;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.18em;
+        margin: 0 0 8px;
+        color: #1a1611;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+      h2::after {
+        content: "";
+        flex: 1;
+        height: 1px;
+        background: #d8d0b8;
+      }
+
+      .summary {
+        font-size: 10pt;
+        line-height: 1.55;
+        margin: 0;
+      }
+      .summary strong {
+        font-weight: 700;
+      }
+
+      /* ───── job ───── */
+      .job-head {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        margin: 0 0 1px;
+      }
+      .job-title {
+        font-size: 10.5pt;
+        font-weight: 700;
+        margin: 0;
+      }
+      .job-title .at {
+        color: #d6724a;
+        font-weight: 700;
+        margin: 0 4px;
+      }
+      .job-dates {
+        font-size: 9pt;
+        color: #555;
+        font-weight: 600;
+        white-space: nowrap;
+      }
+      .job-meta {
+        font-size: 9pt;
+        color: #666;
+        margin: 0 0 8px;
+      }
+      .job-meta .serif {
+        font-size: 10pt;
+        color: #1a1611;
+      }
+      .subhead {
+        font-size: 8.5pt;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        margin: 9px 0 3px;
+        color: #d6724a;
+      }
+      ul {
+        margin: 3px 0 4px 16px;
+        padding: 0;
+      }
+      li {
+        margin-bottom: 3px;
+        line-height: 1.5;
+      }
+      strong {
+        font-weight: 700;
+      }
+
+      /* ───── AI project ───── */
+      .proj-head {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        margin: 0 0 1px;
+      }
+      .proj-title {
+        font-size: 10.5pt;
+        font-weight: 700;
+        margin: 0;
+      }
+      .proj-where {
+        font-size: 9pt;
+        color: #555;
+        font-weight: 600;
+        white-space: nowrap;
+      }
+
+      /* ───── skills ───── */
+      .skill-row {
+        display: flex;
+        align-items: baseline;
+        padding: 4px 0;
+        border-bottom: 1px solid #ece5d2;
+      }
+      .skill-row:last-child {
+        border-bottom: none;
+      }
+      .skill-row .skill-label {
+        flex: 0 0 100px;
+        font-weight: 700;
+        color: #d6724a;
+        text-transform: uppercase;
+        font-size: 8pt;
+        letter-spacing: 0.08em;
+      }
+      .skill-row .skill-val {
+        flex: 1;
+        font-size: 9.5pt;
+        line-height: 1.5;
+      }
+
+      /* ───── education ───── */
+      .edu-head {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+      }
+      .edu-deg {
+        font-size: 10pt;
+        font-weight: 700;
+        margin: 0;
+      }
+      .edu-dates {
+        font-size: 9pt;
+        color: #555;
+        font-weight: 600;
+        white-space: nowrap;
+      }
+      .edu-where {
+        font-size: 9.5pt;
+        color: #333;
+        margin: 2px 0 0;
+      }
+      .edu-where .serif {
+        font-size: 10pt;
+        color: #1a1611;
+      }
+      .edu-meta {
+        font-size: 9pt;
+        color: #555;
+        margin: 1px 0 0;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- ═══════════ HEADER ═══════════ -->
+    <header class="header">
+      <h1 class="name">DHARANI V P</h1>
+      <p class="role">Frontend Engineer · 4+ Years</p>
+      <p class="contact-bar">
+        <a href="mailto:dharanivp22@gmail.com">dharanivp22@gmail.com</a>
+        <span class="sep">·</span>
+        +91 6382587017
+        <span class="sep">·</span>
+        Chennai, India
+        <br />
+        <span class="label">Portfolio</span
+        ><span class="url">dharani-naveen.github.io</span>
+        <span class="sep">·</span>
+        <span class="label">GitHub</span>Dharani-perumal
+        <span class="sep">·</span>
+        <span class="label">LinkedIn</span>dharani-vp
+      </p>
+    </header>
+
+    <!-- ═══════════ PROFILE ═══════════ -->
+    <section class="section">
+      <h2>Profile</h2>
+      <p class="summary">
+        Frontend Engineer with <strong>4+ years</strong> at a fast-paced
+        SaaS startup, building features for an enterprise low-code /
+        no-code platform. Strong in
+        <strong>React, TypeScript, TanStack Query, and Zustand</strong>,
+        with hands-on experience in micro-frontend architecture (Module
+        Federation), shared design systems, and CI/CD. Hands-on with
+        <strong>LLM integration</strong> using OpenAI SDK and Google
+        Gemini 2.5 Pro. Open to frontend roles touching developer tooling,
+        design systems, or AI-assisted product features.
+      </p>
+    </section>
+
+    <!-- ═══════════ EXPERIENCE ═══════════ -->
+    <section class="section">
+      <h2>Experience</h2>
+
+      <div class="job-head">
+        <p class="job-title">
+          Software Engineer, Frontend<span class="at">·</span>Kissflow
+        </p>
+        <span class="job-dates">July 2021 — Present</span>
+      </div>
+      <p class="job-meta">
+        Chennai, India · <span class="serif">Rspack + Module Federation
+        micro-frontend monorepo</span>
+      </p>
+
+      <p class="subhead">TypeScript &amp; React Query Migration</p>
+      <ul>
+        <li>
+          Drove the <strong>TanStack Query (React Query) migration</strong>
+          for the Process service (My Tasks, My Comments, Home dashboard),
+          moving from imperative API calls to a cache-first model with
+          <strong>Zod</strong> runtime validation at API boundaries;
+          reduced redundant requests and simplified loading / error states.
+        </li>
+        <li>
+          Drove the <strong>TypeScript migration</strong> across the
+          Process service: schemas, Zustand stores, hooks, and React
+          components moved from JavaScript to TypeScript with strict
+          typing.
+        </li>
+      </ul>
+
+      <p class="subhead">Design System &amp; UI Consistency</p>
+      <ul>
+        <li>
+          Contributed to the <strong>Common Widgets restructure</strong>
+          (per-platform builds for parallel web / PWA development);
+          maintained shared <strong>Storybook</strong> components
+          (@mention input, print-form layouts, markdown renderer) and
+          owned the <strong>marked</strong> library upgrade with a regex
+          compatibility shim.
+        </li>
+      </ul>
+
+      <p class="subhead">Workflows, Tooling &amp; Code Quality</p>
+      <ul>
+        <li>
+          Shipped the <strong>Decision Table feature in Apps</strong> —
+          feature-flag gated and shipped to production after a controlled
+          rollback / relaunch cycle.
+        </li>
+        <li>
+          Built the <strong>Bulk Import</strong> feature and the
+          <strong>Print configuration revamp</strong> for Process and
+          Board; shipped end-to-end My Tasks, My Comments (bulk resolve,
+          status, permissions), and Report Card improvements.
+        </li>
+        <li>
+          Currently working on a cross-service
+          <strong>Field Deletion Safety</strong> initiative —
+          dependency-aware deletion with cumulative-change review across
+          Process, Board, Dataform, Dataset, App, and Portal.
+        </li>
+        <li>
+          Authored repo-wide <strong>GitHub Actions</strong> (PR labeler,
+          Stylelint formatter); drove ESLint warning cleanup, SonarQube
+          debt reduction, and dead-code removal across services.
+        </li>
+      </ul>
+    </section>
+
+    <!-- ═══════════ AI PROJECT ═══════════ -->
+    <section class="section">
+      <h2>AI &amp; Machine Learning</h2>
+      <div class="proj-head">
+        <p class="proj-title">Decluttering Tool — AI Feature Prototype</p>
+        <span class="proj-where">Hackathon · 2025</span>
+      </div>
+      <ul>
+        <li>
+          Built an <strong>AI-driven feature prototype</strong> using
+          <strong>OpenAI SDK</strong> and
+          <strong>Google Gemini 2.5 Pro</strong> that identifies unused /
+          low-activity apps and recommends decluttering actions; designed
+          prompt templates and a structured-output schema for safe React
+          UI consumption.
+        </li>
+        <li>
+          Implemented early
+          <strong>multi-agent workflow concepts</strong>: separate
+          planner / classifier / recommender steps with intermediate
+          state passed between agents.
+        </li>
+      </ul>
+    </section>
+
+    <!-- ═══════════ SKILLS ═══════════ -->
+    <section class="section">
+      <h2>Technical Skills</h2>
+      <div class="skill-row">
+        <span class="skill-label">Frontend</span>
+        <span class="skill-val"
+          >JavaScript (ES6+) · TypeScript · HTML5 · CSS3 · React · TanStack
+          Query · Zustand · Zod · Ant Design · Storybook · Lingui (i18n) ·
+          Accessibility</span
+        >
+      </div>
+      <div class="skill-row">
+        <span class="skill-label">Architecture</span>
+        <span class="skill-val"
+          >Micro-Frontend Monorepo · Module Federation · Rspack · Webpack ·
+          PWA</span
+        >
+      </div>
+      <div class="skill-row">
+        <span class="skill-label">AI &amp; LLM</span>
+        <span class="skill-val"
+          >OpenAI SDK · Google Gemini 2.5 Pro · Prompt Engineering ·
+          Multi-Agent Workflows · LLM Integration</span
+        >
+      </div>
+      <div class="skill-row">
+        <span class="skill-label">Tooling</span>
+        <span class="skill-val"
+          >Git · GitHub Actions · Jenkins · CI/CD · ESLint · Stylelint ·
+          Prettier · SonarQube · Sentry · Bun · VS Code · Postman</span
+        >
+      </div>
+    </section>
+
+    <!-- ═══════════ EDUCATION ═══════════ -->
+    <section class="section">
+      <h2>Education</h2>
+      <div class="edu-head">
+        <p class="edu-deg">B.E. Computer Science</p>
+        <span class="edu-dates">2017 — 2021</span>
+      </div>
+      <p class="edu-where">
+        <span class="serif">Kongunadu College of Engineering and
+        Technology</span>
+      </p>
+      <p class="edu-meta">CGPA: 8.10</p>
+    </section>
+  </body>
+</html>
